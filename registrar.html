@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registrar</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- ========== HEADER ========== -->
+      <header>
+        <div class="logo-area">
+          <img
+            src="https://svfc-edu.com/public/img/logo-75x75.png"
+            alt="SVFC Logo"
+          />
+          <div class="school-text">
+            <h1>St. Vincent de Ferrer College of Camarin, Inc.</h1>
+            <p>The Home of Quality and Innovative Education</p>
+          </div>
+        </div>
+
+        <!-- ========== TOP NAVIGATION ========== -->
+        <div class="top-nav">
+          <a href="contact-us.html">Contact Us</a>
+
+          <!-- Portal Dropdown -->
+          <div class="nav-item has-dropdown">
+            <button class="drop-btn">
+              Portal <i class="fas fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="https://portal.svfc-edu.com/login">Student Portal</a>
+              <a href="https://portal.svfc-edu.com/faculty/login"
+                >Faculty Portal</a
+              >
+            </div>
+          </div>
+
+          <a href="login.html">Log In</a>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- ========== MAIN NAVIGATION ========== -->
+        <nav id="mainNav">
+          <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="registrar.html" class="active">Registrar</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="jobs.html">Jobs</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- ===================== HERO SECTION ===================== -->
+      <div class="registrar-container">
+        <div class="text-container">
+          <h1 class="svfc-text">SVFC</h1>
+          <h2 class="registrar-text">REGISTRAR</h2>
+        </div>
+      </div>
+
+      <!-- ===================== ABOUT REGISTRAR ===================== -->
+      <section class="main-container">
+        <div class="about-registrar">
+          <h2>About the Registrar’s Office</h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua.
+          </p>
+
+          <h2>Procedure in Requesting Student Documents:</h2>
+
+          <h3>OPTION 1: Via Email</h3>
+          <ul>
+            <li>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+            <li>
+              Excepteur sint occaecat cupidatat non proident, sunt in culpa qui
+              officia deserunt mollit anim id est laborum.
+            </li>
+            <li>
+              <strong>Note:</strong> Lorem ipsum dolor sit amet, consectetur
+              adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+              dolore magna aliqua.
+            </li>
+          </ul>
+
+          <h3>OPTION 2: Via Portal</h3>
+          <ul>
+            <li>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            </li>
+          </ul>
+
+          <h3>OPTION 3: Through the Registrar's Office</h3>
+          <ul>
+            <li>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+              eiusmod tempor.
+            </li>
+            <li>
+              Cupidatat non proident, sunt in culpa qui officia deserunt mollit
+              anim id est.
+            </li>
+          </ul>
+        </div>
+
+        <!-- ===================== SIDE SECTION ===================== -->
+        <div class="side-section">
+          <!-- Quick Links -->
+          <div class="quicklinks-section">
+            <h2>Quick Links</h2>
+            <div class="quick-links">
+              <div class="quick-link-card">
+                <img
+                  src="https://cdn.venngage.com/template/thumbnail/small/09283ec0-0c73-4a7b-beed-1248ed2db125.webp"
+                  alt="Enrollment"
+                  onclick="openLightbox(this)"
+                />
+                <p class="quick-link-title">Enrollment & Registration Forms</p>
+              </div>
+              <div class="quick-link-card">
+                <img
+                  src="https://cdn.vectorstock.com/i/500p/53/94/colorful-academic-calendar-with-notes-vector-59965394.jpg"
+                  alt="calendar"
+                  onclick="openLightbox(this)"
+                />
+                <p class="quick-link-title">Academic Calendar</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Business Hours -->
+          <div class="business-hours">
+            <h2>Business Hours</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+            <p>Monday – Friday: 8:00 AM – 5:00 PM</p>
+            <p>Saturday: 8:00 AM – 12:00 NN</p>
+            <p>Sunday: Closed</p>
+          </div>
+        </div>
+
+        <!-- ===================== LIGHTBOX ===================== -->
+        <div id="lightbox" class="lightbox">
+          <div class="lightbox-content">
+            <span class="close" onclick="closeLightbox()">&times;</span>
+            <img id="lightbox-img" src="" alt="Expanded" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== ANNOUNCEMENTS ===================== -->
+      <section class="announcement-section">
+        <h2>ANNOUNCEMENTS</h2>
+        <div class="announcement-cards">
+          <div class="announcement-card">
+            <img
+              src="https://svfc-edu.com/public/img/poster.webp"
+              alt="Announcement 1"
+              onclick="openLightbox(this)"
+            />
+            <div class="announcement-info">
+              <p class="announcement-date">October 5, 2025</p>
+              <p class="announcement-caption">Enrollment for 2nd Semester</p>
+            </div>
+          </div>
+
+          <div class="announcement-card">
+            <img
+              src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzTHD9mtLB6xrOrKIV5sw0DH65ZDz6K2rZ8eZb-rx65rAemoTalbGbQ9W7aW7l0tKHhJ0&usqp=CAU"
+              alt="Announcement 2"
+              onclick="openLightbox(this)"
+            />
+            <div class="announcement-info">
+              <p class="announcement-date">September 25, 2025</p>
+              <p class="announcement-caption">Release of Grades Notice</p>
+            </div>
+          </div>
+
+          <div class="announcement-card">
+            <img
+              src="https://svfc-edu.com/public/img/DHARBINGER-MAGAZINE/DHARBINGER-MAGAZINE-ISSUE-1_page-0034.jpg"
+              alt="Announcement 3"
+              onclick="openLightbox(this)"
+            />
+            <div class="announcement-info">
+              <p class="announcement-date">August 30, 2025</p>
+              <p class="announcement-caption">Registrar Office Advisory</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== FAQ SECTION ===================== -->
+      <section class="faq-section">
+        <h2 class="faq-title">Frequently Asked Questions</h2>
+
+        <div class="accordion">
+          <div class="accordion-header">
+            How can I obtain my student number?
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer
+              nec odio. Praesent libero.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-header">How can I request my transcript?</div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed
+              cursus ante dapibus diam.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-header">
+            What is the process for enrollment verification?
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla
+              quis sem at nibh elementum imperdiet.
+            </p>
+          </div>
+        </div>
+
+        <div class="accordion">
+          <div class="accordion-header">
+            Where can I submit my academic records?
+          </div>
+          <div class="accordion-content">
+            <p>
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis
+              sagittis ipsum. Praesent mauris.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== TEAM SECTION ===================== -->
+      <div class="team-container">
+        <h2>MEET REGISTRAR TEAM</h2>
+
+        <!-- Registrar -->
+        <div class="staff-container registrar">
+          <div class="staff-member">
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Ms. Jane Diazon"
+            />
+            <h3>Ms. Jane Diazon</h3>
+            <p class="role">Registrar</p>
+          </div>
+        </div>
+
+        <!-- Other Staff -->
+        <div class="staff-container other-staff">
+          <div class="staff-member">
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Ms. Angela Cereno"
+            />
+            <h3>Ms. Angela Cereno</h3>
+            <p class="role">Assistant Registrar</p>
+          </div>
+
+          <div class="staff-member">
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Ms. Bea Masujer"
+            />
+            <h3>Ms. Bea Masujer</h3>
+            <p class="role">Document Coordinator</p>
+          </div>
+
+          <div class="staff-member">
+            <img
+              src="data:image/jpeg;base64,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"
+              alt="Ms. Liezel Filomeno"
+            />
+            <h3>Ms. Liezel Filomeno</h3>
+            <p class="role">Records Clerk</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ========== FOOTER TOP SECTION ========== -->
+      <footer class="footer-top">
+        <div class="footer-content">
+          <h1>St. Vincent de Ferrer College of Camarin, Inc.</h1>
+
+          <div class="info-row">
+            <div class="school-address">
+              <p><strong>School Address:</strong></p>
+              <p>
+                SVFC Compound,<br />San Vicente Ferrer Road,<br />Area D, Brgy.
+                178,<br />Camarin, Caloocan City
+              </p>
+            </div>
+
+            <div class="admissions">
+              <p><strong>Admissions</strong></p>
+              <ul>
+                <li>> Special Education Program Department (SEPD)</li>
+                <li>> Homeschooling</li>
+              </ul>
+            </div>
+
+            <div class="contact-numbers">
+              <p><strong>Admission/Concierge Numbers:</strong></p>
+              <p>
+                SMART 0968-729-2593<br />SMART 0969-597-2577<br />SMART
+                0908-658-1680<br />SMART 0969-597-2586
+              </p>
+            </div>
+          </div>
+
+          <!-- ========== SOCIAL MEDIA SECTION ========== -->
+          <div class="social-media">
+            <p><strong>Follow us:</strong></p>
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/SVFCofCamarinOfficialPage/"
+                target="_blank"
+                class="icon facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="https://youtube.com/@svfcmultimedia?si=eF4ploul9z9I-Sk3"
+                target="_blank"
+                class="icon youtube"
+              >
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- ========== NEWSLETTER SECTION ========== -->
+          <div class="newsletter-tab">
+            <div class="newsletter-line"></div>
+            <h4>Subscribe to Our Newsletter</h4>
+            <p class="newsletter-description">
+              Stay updated with the latest news and events from our school.
+            </p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- ========== FOOTER BOTTOM SECTION ========== -->
+      <footer class="footer-bottom">
+        <p class="copyright">
+          Copyright © St. Vincent de Ferrer College of Camarin, Inc. All Rights
+          Reserved
+          <br />
+          <br />
+          Shamel Jane D. Francisco BSIT 3 - A
+        </p>
+      </footer>
+    </div>
+
+    <!-- ========== SCRIPT ========== -->
+    <script src="scripts.js"></script>
+  </body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SVFC Jobs</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- ========== HEADER ========== -->
+      <header>
+        <div class="logo-area">
+          <img
+            src="https://svfc-edu.com/public/img/logo-75x75.png"
+            alt="SVFC Logo"
+          />
+          <div class="school-text">
+            <h1>St. Vincent de Ferrer College of Camarin, Inc.</h1>
+            <p>The Home of Quality and Innovative Education</p>
+          </div>
+        </div>
+
+        <!-- ========== TOP NAVIGATION ========== -->
+        <div class="top-nav">
+          <a href="contact-us.html">Contact Us</a>
+
+          <!-- Portal Dropdown -->
+          <div class="nav-item has-dropdown">
+            <button class="drop-btn">
+              Portal <i class="fas fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="https://portal.svfc-edu.com/login">Student Portal</a>
+              <a href="https://portal.svfc-edu.com/faculty/login"
+                >Faculty Portal</a
+              >
+            </div>
+          </div>
+
+          <a href="login.html">Log In</a>
+        </div>
+
+        <!-- Hamburger -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <!-- ========== MAIN NAVIGATION ========== -->
+        <nav id="mainNav">
+          <ul>
+            <li><a href="homepage.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="registrar.html">Registrar</a></li>
+            <li><a href="admission.html">Admission</a></li>
+            <li><a href="jobs.html" class="active">Jobs</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <!-- ===================== HERO SECTION ===================== -->
+      <div class="registrar-container">
+        <div class="text-container">
+          <h1 class="svfc-text">SVFC</h1>
+          <h2 class="registrar-text">JOBS OFFER</h2>
+        </div>
+      </div>
+
+      <!-- About SVFC JOBS -->
+      <section class="about-jobs">
+        <h1>SVFC JOBS</h1>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vivamus
+          convallis, metus sed luctus tincidunt, lorem eros posuere est.
+        </p>
+        <h2>Available Positions</h2>
+        <div class="underline"></div>
+      </section>
+
+      <!-- ======== FILTER PANEL ======== -->
+      <div class="filter-container">
+        <input type="text" id="titleFilter" placeholder="Search Job Title" />
+        <select id="departmentFilter">
+          <option value="">All Departments</option>
+          <option value="IT">IT</option>
+          <option value="PE">PE</option>
+          <option value="Registrar">Registrar</option>
+          <option value="Substitute Teacher">Substitute Teacher</option>
+          <option value="Music">Music</option>
+          <option value="SPED">SPED</option>
+          <option value="English">English</option>
+          <option value="Science">Science</option>
+          <option value="Math">Math</option>
+          <option value="Guidance">Guidance</option>
+        </select>
+      </div>
+
+      <!-- ===== JOB LIST ===== -->
+      <section class="jobs-container" id="jobsContainer"></section>
+
+      <!-- ===== SIDEBAR FOR JOB DETAILS ===== -->
+      <div class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+          <h2 id="job-title">Job Title</h2>
+          <button class="close-btnn" onclick="closeSidebar()">×</button>
+        </div>
+        <div class="sidebar-content" id="job-description"></div>
+        <button class="apply-btn">Apply Now</button>
+      </div>
+
+      <!-- ========== FOOTER TOP SECTION ========== -->
+      <footer class="footer-top">
+        <div class="footer-content">
+          <h1>St. Vincent de Ferrer College of Camarin, Inc.</h1>
+
+          <div class="info-row">
+            <div class="school-address">
+              <p><strong>School Address:</strong></p>
+              <p>
+                SVFC Compound,<br />San Vicente Ferrer Road,<br />Area D, Brgy.
+                178,<br />Camarin, Caloocan City
+              </p>
+            </div>
+
+            <div class="admissions">
+              <p><strong>Admissions</strong></p>
+              <ul>
+                <li>> Special Education Program Department (SEPD)</li>
+                <li>> Homeschooling</li>
+              </ul>
+            </div>
+
+            <div class="contact-numbers">
+              <p><strong>Admission/Concierge Numbers:</strong></p>
+              <p>
+                SMART 0968-729-2593<br />SMART 0969-597-2577<br />SMART
+                0908-658-1680<br />SMART 0969-597-2586
+              </p>
+            </div>
+          </div>
+
+          <!-- ========== SOCIAL MEDIA SECTION ========== -->
+          <div class="social-media">
+            <p><strong>Follow us:</strong></p>
+            <div class="social-icons">
+              <a
+                href="https://www.facebook.com/SVFCofCamarinOfficialPage/"
+                target="_blank"
+                class="icon facebook"
+              >
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a
+                href="https://youtube.com/@svfcmultimedia?si=eF4ploul9z9I-Sk3"
+                target="_blank"
+                class="icon youtube"
+              >
+                <i class="fab fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- ========== NEWSLETTER SECTION ========== -->
+          <div class="newsletter-tab">
+            <div class="newsletter-line"></div>
+            <h4>Subscribe to Our Newsletter</h4>
+            <p class="newsletter-description">
+              Stay updated with the latest news and events from our school.
+            </p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Enter your email" required />
+              <button type="submit">Subscribe</button>
+            </div>
+          </div>
+        </div>
+      </footer>
+
+      <!-- ========== FOOTER BOTTOM SECTION ========== -->
+      <footer class="footer-bottom">
+        <p class="copyright">
+          Copyright © St. Vincent de Ferrer College of Camarin, Inc. All Rights
+          Reserved
+          <br />
+          <br />
+          Shamel Jane D. Francisco BSIT 3 - A
+        </p>
+      </footer>
+    </div>
+
+    <!-- ========== SCRIPT ========== -->
+    <script src="scripts.js"></script>
+  </body>
+</html>
